@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devon Rex-katter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Devon Rex-katter</h1>
+        <nav>
+            <ul>
+                <li><a href="#om">Om rasen</a></li>
+                <li><a href="#bilder">Bilder</a></li>
+                <li><a href="#fakta">Fakta</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="om">
+            <h2>Om Devon Rex</h2>
+            <p>Devon Rex är en ovanlig, älskvärd och charmig kattras med lockig päls, stora öron och en mycket social personlighet. De är ofta beskrivna som "hundlika" katter som gillar att vara nära sina människor. Detta är en testsida i kursen Digital Analys</p>
+        </section>
+
+        <section id="bilder">
+            <h2>Bilder</h2>
+            <div class="bildgalleri">
+                <img src="IMG_9896.jpeg" alt="Devon Rex kattunge sitter mot vägg">
+                <img src="IMG_1949.jpg" alt="Devon Rex katt tittar ut genom fönstret">
+            </div>
+        </section>
+
+        <section id="fakta">
+            <h2>Roliga fakta om Devon Rex</h2>
+            <button id="faktaBtn">Visa en slumpmässig fakta</button>
+            <p id="faktaText"></p>
+        </section>
+
+        <section id="kontakt">
+            <h2>Kontakta oss</h2>
+            <form id="kontaktForm">
+                <label for="namn">Namn:</label>
+                <input type="text" id="namn" name="namn" required>
+
+                <label for="meddelande">Meddelande:</label>
+                <textarea id="meddelande" name="meddelande" required></textarea>
+
+                <button type="submit">Skicka</button>
+            </form>
+            <p id="formSvar"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Devon Rex Enthusiasts</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
